@@ -1,0 +1,14 @@
+.main {
+    width:90%;
+    height:90%;
+    background-color: gray;
+    margin: auto;
+    margin-right: auto;
+}
+.container {
+    border: 2px solid black;
+    margin: 2px;
+}
+.title {
+    text-align: center;
+}
